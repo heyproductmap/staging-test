@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:02_discovery/growth-sales/founder-led-sales.md -->
+
 # Founder-Led Sales Playbook
 
 > Phase 2 — Discovery
@@ -61,7 +63,7 @@ Hire the first salesperson only when all of these are true:
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Define ICP and segments](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/startups_icp)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to sharpen the target list, qualify prospects against your ICP, and tune outreach to each segment.
+Fill in this context file with the **[Define ICP and segments](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/startups_icp)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to sharpen the target list, qualify prospects against your ICP, and tune outreach to each segment.
 
 ## Related
 

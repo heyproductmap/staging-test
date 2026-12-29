@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:03_analysis/kpis-metrics/metrics-tracking.md -->
+
 # Metrics Tracking
 
 **Competency:** Delivery
@@ -106,7 +108,7 @@ Replace placeholder event names with the actual events relevant to your product.
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Make data-driven decisions](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/analysis)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to define your north star metric, build a metrics dashboard, and tie tracking to validation milestones and PMF signals.
+Fill in this context file with the **[Make data-driven decisions](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/analysis)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to define your north star metric, build a metrics dashboard, and tie tracking to validation milestones and PMF signals.
 
 ## Related
 

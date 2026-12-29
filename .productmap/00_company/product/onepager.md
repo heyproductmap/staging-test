@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:00_company/product/onepager.md -->
+
 # Product Onepager
 
 > One-page product summary for alignment across the team, investors, and new hires. Keep it current — update whenever strategy or positioning shifts.
@@ -58,7 +60,7 @@
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Define strategy and roadmap](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/strategy)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to draft or refine the one-liner, core components, target users, and differentiated value proposition.
+Fill in this context file with the **[Define strategy and roadmap](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/strategy)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to draft or refine the one-liner, core components, target users, and differentiated value proposition.
 
 ## Related
 

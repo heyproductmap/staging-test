@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:04_delivery/backlog-requirements/backlog.md -->
+
 # Backlog — [Your Product Name]
 
 > Last updated: [YYYY-MM-DD] — Owner: [Name]
@@ -20,17 +22,17 @@ Items currently in progress or committed to the current sprint.
 
 ## Backlog (Prioritised, Not Yet Scheduled)
 
-Items groomed and ready for an upcoming sprint.
+### Customer-profile validation refinements
 
-| ID | Item | Type | Priority | Size | Theme | Notes |
-|----|------|------|----------|------|-------|-------|
-| [#] | [Fill in: work item title] | [Feature / Bug / Chore / Research] | [High / Med / Low] | [S / M / L / XL] | [Strategic theme] | [Context or open questions] |
-| [#] | [Fill in] | | | | | |
-| [#] | [Fill in] | | | | | |
-| [#] | [Fill in] | | | | | |
-| [#] | [Fill in] | | | | | |
+Working draft for Graphica; not sprint commitments. These refine the corresponding items in the draft project backlog.
 
----
+| ID | Item | Type | Scope |
+|---|---|---|---|
+| GRA-01 | Customer validation | Research | Compare finding new references, recovering saved ones, and assembling a board. Capture consequences and current alternatives for each. |
+| GRA-02 | Segment decision | Research | Compare independent designers and small studios on recurring need, buying authority, and willingness to pay before choosing one. |
+| GRA-06 | Monetization experiment | Experiment | Test payment for a real client-ready board, then check whether the customer pays again on a later project. |
+
+Which pain to investigate first remains open. Owners, effort estimates, sprint dates, and acceptance criteria are not yet assigned.
 
 ## Backlog Grooming Notes
 
@@ -56,7 +58,7 @@ Items that have been considered but are not being pursued in the near term. Revi
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Prioritize product backlog](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/process)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to groom active items, apply prioritization frameworks, and keep the backlog aligned with roadmap themes.
+Fill in this context file with the **[Prioritize product backlog](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/process)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to groom active items, apply prioritization frameworks, and keep the backlog aligned with roadmap themes.
 
 ## Related
 

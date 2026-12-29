@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:05_operations/finance/finance.md -->
+
 # Finance — Overview
 
 > Phase 5 — Operations
@@ -36,7 +38,7 @@ A lightweight monthly close keeps numbers trustworthy for decisions and investor
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Calculate unit economics](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/startups_unit_economics)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to connect operational spend to per-customer economics and spot where money leaks.
+Fill in this context file with the **[Calculate unit economics](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/startups_unit_economics)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to connect operational spend to per-customer economics and spot where money leaks.
 
 ## Related
 

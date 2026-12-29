@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:05_operations/legal/founder-agreements.md -->
+
 # Founder Agreements
 
 > Phase 5 — Operations
@@ -54,7 +56,7 @@ Think through these before they happen; record the agreed answers.
 
 ## Product Map AI Agent
 
-Discuss roles, expectations, and difficult founder conversations with the **[Lead and collaborate with teams](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/people)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c).
+Discuss roles, expectations, and difficult founder conversations with the **[Lead and collaborate with teams](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/people)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a).
 
 ## Related
 

@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:02_discovery/growth-sales/growth-sales.md -->
+
 # Growth & Sales — Overview
 
 > Phase 2 — Discovery

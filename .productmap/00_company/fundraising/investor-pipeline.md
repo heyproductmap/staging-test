@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:00_company/fundraising/investor-pipeline.md -->
+
 # Investor Pipeline
 
 > Tracker for the current raise. Run it like a sales pipeline: batch conversations, keep momentum, and always know the next step for every live thread.

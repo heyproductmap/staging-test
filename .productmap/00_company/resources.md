@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:00_company/resources.md -->
+
 # Resources
 
 > Key links, accounts, and tools the team uses daily. Update when anything changes — stale links are worse than no links.

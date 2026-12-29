@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:02_discovery/marketing/marketing.md -->
+
 # Marketing — Overview
 
 > Phase 2 — Discovery

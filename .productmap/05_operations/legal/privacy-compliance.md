@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:05_operations/legal/privacy-compliance.md -->
+
 # Privacy & Compliance
 
 > Phase 5 — Operations

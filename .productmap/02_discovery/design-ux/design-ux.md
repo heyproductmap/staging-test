@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:02_discovery/design-ux/design-ux.md -->
+
 # Design & UX — Overview
 
 > Phase 2 — Discovery

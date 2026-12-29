@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:01_strategy/mvp-roadmap/roadmap.md -->
+
 # Roadmap — [Your Product Name]
 
 > Last updated: [YYYY-MM-DD] — Owner: [Name]
@@ -49,7 +51,7 @@ Unscheduled. Revisit when evidence changes; most items here should die or change
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Define strategy and roadmap](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/strategy)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to frame Now / Next / Later around validation milestones and sequence experiments before build work.
+Fill in this context file with the **[Define strategy and roadmap](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/strategy)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to frame Now / Next / Later around validation milestones and sequence experiments before build work.
 
 ## Related
 

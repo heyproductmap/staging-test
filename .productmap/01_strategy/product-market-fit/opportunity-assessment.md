@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:01_strategy/product-market-fit/opportunity-assessment.md -->
+
 # Opportunity Assessment
 
 **Competency:** Discovery
@@ -54,7 +56,7 @@ Use this table to compare opportunities side by side before committing to one.
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Product discovery to solution](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/generation)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to compare opportunities, score strategic fit, and decide what to validate next.
+Fill in this context file with the **[Product discovery to solution](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/generation)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to compare opportunities, score strategic fit, and decide what to validate next.
 
 ## Related
 

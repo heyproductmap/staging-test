@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:04_delivery/backlog-requirements/prioritization.md -->
+
 # Prioritization
 
 **Competency:** Strategy
@@ -80,7 +82,7 @@ Prioritisation is not just about what to do — it is about what not to do. Comm
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Prioritize product backlog](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/process)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to score items with RICE or MoSCoW, fill in prioritization tables, and document defensible trade-offs.
+Fill in this context file with the **[Prioritize product backlog](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/process)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to score items with RICE or MoSCoW, fill in prioritization tables, and document defensible trade-offs.
 
 ## Related
 

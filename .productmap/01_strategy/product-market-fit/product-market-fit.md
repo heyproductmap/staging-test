@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:01_strategy/product-market-fit/product-market-fit.md -->
+
 # Product-Market Fit — Overview
 
 > Phase 1 — Strategy

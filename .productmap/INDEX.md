@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:INDEX.md -->
+
 # .productmap — Startup Knowledge Index
 
 This is your startup knowledge base: a lean, founder-focused library covering company context, strategy, discovery, analysis, delivery, and operations. Fill in project-specific content as you validate and build.
@@ -91,6 +93,6 @@ Raw, unprocessed inputs — not curated knowledge. Agents should prefer structur
 
 Open this knowledge base in Product Map to work with AI agents using your project context:
 
-**[Open project in Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c)**
+**[Open project in Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a)**
 
-Project ID: `d1de6485-9e68-4da3-a658-09eb2157966c`
+Project ID: `abcf724f-8a98-5527-aa7c-776b93d4ff0a`

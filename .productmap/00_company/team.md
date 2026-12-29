@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:00_company/team.md -->
+
 # Team
 
 > Founding team, advisors, and how you work together. Update when anyone joins, leaves, or changes focus.
@@ -55,7 +57,7 @@
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Team collaboration](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/people)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to split founder responsibilities, set working norms, and structure advisor relationships.
+Fill in this context file with the **[Team collaboration](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/people)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to split founder responsibilities, set working norms, and structure advisor relationships.
 
 ## Related
 

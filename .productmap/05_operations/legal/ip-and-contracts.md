@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:05_operations/legal/ip-and-contracts.md -->
+
 # IP & Contracts
 
 > Phase 5 — Operations

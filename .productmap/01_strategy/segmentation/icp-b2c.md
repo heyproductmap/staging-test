@@ -1,3 +1,5 @@
+<!-- PRODUCTMAP_TEMPLATE_BASELINE: startup@v1:01_strategy/segmentation/icp-b2c.md -->
+
 # ICP — B2C (Individual Users)
 
 **Motion:** B2C / PLG — the buyer and the end user are the same person (or the individual self-serves and may expense later).
@@ -6,55 +8,60 @@ Use this template when you sell to **people**, not buying committees: freemium, 
 
 ## Profile
 
-[Fill in: 2–3 sentence description of the ideal individual customer. Who are they? What are they trying to accomplish? What does a typical day look like?]
+**Status: unvalidated working hypothesis; proposed initial test segment.** Independent freelance brand and visual-identity designers who work on recurring paid client briefs and create mood boards to present early creative directions. B2C here means an individual professional buying for themselves, not a hobbyist audience.
 
-Example: "An individual professional who [core job-to-be-done]. They [context or constraint]. They want [desired outcome], not [anti-pattern or failed alternative]."
+**Positioning hypothesis:** For independent brand designers developing a visual direction for a client brief, Graphica is a visual inspiration workspace designed to turn references into a cohesive mood board by bringing discovery, saved references, and board creation into one workflow.
 
----
+**Product fit hypothesis:** Planned visual search and similar-design suggestions could support discovery; libraries could make references easier to recover and reuse; mood boards could assemble those references into a direction for client review. Better results, client-readiness, and time savings are not yet proven.
+
+**Buying and adoption hypothesis:** The designer is likely both user and buyer, making self-serve adoption plausible; willingness to pay remains unknown. Free alternatives, occasional use, and the effort of moving existing collections could undermine adoption. Small design studios remain a later expansion hypothesis because shared-library needs and buying decisions add complexity.
 
 ## Attributes
 
-| Attribute | Description |
-|-----------|-------------|
-| **Role / Title** | [Fill in: e.g., Product Manager, Senior PM, Founder acting as PM, indie maker] |
-| **Seniority / Life stage** | [Fill in: e.g., mid-level (2–5 years), career switcher, student, hobbyist] |
-| **Context** | [Fill in: e.g., startup employee, freelancer, side project, personal use] |
-| **Goals** | [Fill in: what does this person want to achieve — personally or in daily work?] |
-| **Frustrations** | [Fill in: what slows them down or causes stress? What problems are they aware of?] |
-| **Tools Used** | [Fill in: e.g., apps and services they already use in this category] |
-| **Where They Discover** | [Fill in: e.g., social channels, communities, app stores, search, word of mouth] |
-| **Willingness to Pay** | [Fill in: e.g., self-pay up to $X/month; annual vs monthly preference; free-tier expectations] |
-
----
+| Dimension | Working hypothesis |
+|---|---|
+| Role and context | Independent freelance brand/visual-identity designer doing recurring paid client projects. |
+| Goal | Present a coherent creative direction using relevant visual references. |
+| Pain | References scattered across feeds, bookmarks, and folders; repeated searching and manual organization to recover saved material or assemble a cohesive board. |
+| Adoption triggers | New client brief, tight presentation deadline, or difficulty finding a reference from an earlier project. |
+| Current alternatives | Image-discovery feeds, browser bookmarks, local folders, and manually assembled mood boards; actual tool combinations need verification. |
+| Buyer and access | Designer is user and buyer. Self-serve adoption is plausible; professional communities and referrals are unproven candidate channels. |
+| Willingness to pay | Unvalidated; no price established. A professional subscription may work if it demonstrably reduces repeated search and organization work. Larger libraries alone may not justify upgrading. |
 
 ## Behavioral Signals
 
-A user is a strong B2C fit if they exhibit these behaviours:
+Hypothesized strong-fit behaviors:
 
-- [Fill in: e.g., signs up without a sales call and completes core onboarding alone]
-- [Fill in: e.g., returns within the first 7 days and forms a habit loop]
-- [Fill in: e.g., already pays for adjacent consumer or prosumer tools]
-- [Fill in: e.g., shares, refers, or posts about tools they like]
-- [Fill in: e.g., converts from free → paid on a clear value moment]
+- Repeatedly creates reference boards for client work.
+- Searches previous collections for reusable references.
+- Combines several discovery and organization tools.
+- Can describe a recent workflow failure and concrete consequences.
+
+These are interview qualification signals, not observed customer evidence.
 
 ## Jobs to Be Done
 
-- When [situation], I want to [motivation], so I can [outcome].
-  - [Fill in: e.g., "When I need to prioritise my backlog, I want a structured framework, so I can defend my decisions to stakeholders."]
-- [Fill in: second JTBD]
-- [Fill in: third JTBD]
+"When a new client brief arrives, help me find relevant visual references, organize them, and assemble a cohesive mood board so I can present an early creative direction for client review."
 
 ## Disqualifiers (B2C)
 
-Exclude individuals who:
+Poor-fit hypotheses:
 
-- [Fill in: e.g., only evaluate via procurement / RFP and never self-serve]
-- [Fill in: e.g., need enterprise SSO, contracts, or multi-seat admin before trying]
-- [Fill in: e.g., have no recurring personal or discretionary budget for the category]
+- Casual inspiration browsers or infrequent mood-board creators.
+- People primarily seeking image generation or audience exposure.
+
+## Validation Priority
+
+Test individual workflow value before assuming team value. B2C has a simpler buying decision; B2B remains an expansion hypothesis with additional collaboration and purchasing complexity.
+
+- Interview 3–5 independent designers in one discipline about their most recent project, current tools, repeated friction, and actual spending.
+- Refine this ICP around the strongest repeated pattern; interest without switching behavior is weak evidence.
+- Freelance brand/visual-identity design is a proposed starting discipline, still awaiting confirmation.
+- Explore the [B2B ICP](./icp-b2b.md) when interviews reveal shared-reference problems, then test with team users and a budget owner.
 
 ## Product Map AI Agent
 
-Fill in this context file with the **[Define ICP and segments](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c/chat/startups_icp)** agent on [Product Map](https://productmap.dev/profile/assistant/d1de6485-9e68-4da3-a658-09eb2157966c). Use it to profile your ideal individual customer, capture jobs-to-be-done, and refine behavioral fit signals for a B2C / PLG motion.
+Fill in this context file with the **[Define ICP and segments](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a/chat/startups_icp)** agent on [Product Map](https://productmap.dev/profile/assistant/abcf724f-8a98-5527-aa7c-776b93d4ff0a). Use it to profile your ideal individual customer, capture jobs-to-be-done, and refine behavioral fit signals for a B2C / PLG motion.
 
 ## Related
 
