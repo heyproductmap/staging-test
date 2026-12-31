@@ -10,19 +10,48 @@ Business model work defines how your startup creates, delivers, and captures val
 
 ## Lean Canvas (primary artefact)
 
-| Block | Your answer | Validated / Assumed |
-|---|---|---|
-| **Problem** | [Fill in: top 1–3 problems your customer has] | [Assumed] |
-| **Customer Segments** | [Fill in: target customers and early adopters — see [segmentation](../segmentation/segmentation.md)] | [Assumed] |
-| **Unique Value Proposition** | [Fill in: single clear message — why you are different and worth attention] | [Assumed] |
-| **Solution** | [Fill in: top 3 capabilities that address the problems] | [Assumed] |
-| **Channels** | [Fill in: paths to reach customers — see [gtm-launch](../../02_discovery/marketing/gtm-launch.md)] | [Assumed] |
-| **Revenue Streams** | [Fill in: pricing model, who pays, first revenue source] | [Assumed] |
-| **Cost Structure** | [Fill in: main fixed and variable costs — see [finance](../../05_operations/finance/finance.md)] | [Assumed] |
-| **Key Metrics** | [Fill in: 1–3 numbers that show real progress — see [kpis-metrics](../../03_analysis/kpis-metrics/kpis-metrics.md)] | [Assumed] |
-| **Unfair Advantage** | [Fill in: what cannot easily be copied or bought] | [Assumed] |
+**Status:** First-pass draft; paid demand and customer traction are not established in the available context. **Known** denotes documented product direction, not validated customer demand. **Assumed** denotes a hypothesis to test.
 
-> Every block still marked **Assumed** belongs in the hypothesis backlog in [02_discovery/experiments/experiments.md](../../02_discovery/experiments/experiments.md).
+| Block | Notes |
+|---|---|
+| **Customer Segments** | **Assumed:** Early adopters are independent professional designers working on recurring client briefs. These designers are both users and prospective paying customers for professional use; free users pay nothing. |
+| **Problem** | **Assumed:** Finding relevant references takes too long; saved references are hard to find again; turning references into client-ready mood boards is fragmented. Alternatives include existing inspiration tools, folders, and manual boards. |
+| **Unique Value Proposition** | **Assumed:** Find, organize, and shape visual references in one workspace. High-level concept: an AI-assisted inspiration library for client projects. |
+| **Solution** | **Known:** Planned web and iOS MVP capabilities include visual search, personal and shared libraries, mood-board generation, and a public feed. **Assumed:** Visual similarity and color search make relevant references easier to find. |
+| **Channels** | **Assumed:** Reach independent designers through design communities and direct outreach. |
+| **Revenue Streams** | **Known:** The proposed model keeps personal discovery free and charges for deeper professional workflows. **Assumed:** Independent designers will pay for recurring project and library use. |
+| **Cost Structure** | **Assumed:** Ongoing product development and maintenance; usage-dependent hosting, image storage, and AI processing; customer acquisition and support. |
+| **Key Metrics** | **Assumed:** Completed client-ready boards, repeat use across projects, and paying customers. |
+| **Unfair Advantage** | Not established. |
+
+Assumed notes remain validation hypotheses, not evidence of demand.
+
+### Model Fit and Customer Story
+
+- **Draft startup type: B2C.** The independent designer is both user and prospective payer. A separate B2B studio model remains a future hypothesis.
+- **Unvalidated customer story:** An independent designer discovers Graphica through a design community or direct outreach, builds a client-ready board, and pays for recurring professional use.
+- **Scope mismatch:** The public feed also serves artists seeking exposure and people browsing their work. This audience has neither a proven payer nor evidence that deals would remain on-platform. Promotion revenue stays outside the core canvas pending validation; the draft prioritizes the designer workflow rather than a multi-sided marketplace model.
+
+### Revenue and Cost Consistency Check
+
+**Result:** Numeric fit cannot yet be verified. Price, paying-customer volume, conversion, acquisition cost, retention, and service costs are not established in the available documents.
+
+- Monthly revenue = paying customers × monthly revenue per customer.
+- Monthly contribution = paying customers × (monthly revenue per customer − variable cost per paying customer).
+- Break-even paying customers = monthly fixed costs ÷ monthly contribution per paying customer, provided contribution is positive.
+- Contribution-based lifetime value = monthly contribution per customer × average paid lifetime in months; compare with acquisition cost per paying customer.
+
+These equations define inputs for a later unit-economics check, not evidence of viability.
+
+### Riskiest Assumption and Proposed Test
+
+**Riskiest assumption:** Independent designers have a recurring enough problem to pay for Graphica on real client work.
+
+**Proposed test:** Offer 10 qualified designers a paid pilot for a real client brief. Record actual payments, then ask paying participants to use and pay for Graphica on a later project.
+
+**Proposed decision rule:** Continue testing this segment if at least 3 of 10 pay initially and at least 2 of those 3 pay again. Otherwise, revisit the problem or segment. This is an unvalidated experiment threshold, not an established benchmark.
+
+**Outstanding evidence:** Current customer and revenue status, actual pricing, and cost figures are needed before checking numerical economics.
 
 ## Draft Pricing Strategy — Graphica
 
